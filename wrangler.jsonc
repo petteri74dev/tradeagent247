@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers – staattinen sivusto (Next.js static export -> ./out).
+  // Deploy: `npx wrangler deploy` (buildaa ensin: `npm run build`).
+  "name": "tradeagent247",
+  "compatibility_date": "2026-07-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
