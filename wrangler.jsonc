@@ -6,8 +6,11 @@
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page"
-  }
-  // HUOM: custom_domain-reitit poistettu — tradeagent247.com osoittaa jo
-  // olemassa olevaan tuotantosivustoon (VPS/nginx). Ei kaapata domainia
-  // ennen kuin on päätetty kumpi sivusto sen omistaa.
+  },
+  // Domain siirretty VPS:ltä Cloudflare Workersiin (käyttäjän päätös).
+  // wrangler luo custom domainin deployn yhteydessä.
+  "routes": [
+    { "pattern": "tradeagent247.com", "custom_domain": true },
+    { "pattern": "www.tradeagent247.com", "custom_domain": true }
+  ]
 }
