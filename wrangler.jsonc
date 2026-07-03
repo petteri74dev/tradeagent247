@@ -6,11 +6,8 @@
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page"
-  },
-  // Custom domain: wrangler luo domainin + DNS-tietueet automaattisesti
-  // deployn yhteydessä (zone on jo Cloudflaressa).
-  "routes": [
-    { "pattern": "tradeagent247.com", "custom_domain": true },
-    { "pattern": "www.tradeagent247.com", "custom_domain": true }
-  ]
+  }
+  // HUOM: custom_domain-reitit poistettu — tradeagent247.com osoittaa jo
+  // olemassa olevaan tuotantosivustoon (VPS/nginx). Ei kaapata domainia
+  // ennen kuin on päätetty kumpi sivusto sen omistaa.
 }
